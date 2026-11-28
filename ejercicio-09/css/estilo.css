@@ -1,0 +1,27 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #eeeeee;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+}
+
+.tarjeta {
+    background-color: white;
+    width: 250px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+
+h2 {
+    color: green;
+}
