@@ -1,0 +1,17 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #eeeeee;
+}
+
+select {
+    padding: 10px;
+}
+
+#tarjeta {
+    width: 300px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid black;
+}
