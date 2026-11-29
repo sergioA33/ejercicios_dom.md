@@ -1,0 +1,28 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #eeeeee;
+}
+
+#imagenPrincipal {
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+}
+
+.miniaturas {
+    margin-top: 20px;
+}
+
+.miniatura {
+    width: 100px;
+    height: 70px;
+    object-fit: cover;
+    margin: 5px;
+    cursor: pointer;
+    border: 3px solid transparent;
+}
+
+.miniatura:hover {
+    border: 3px solid green;
+}
